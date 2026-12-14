@@ -1,3 +1,9 @@
+## Links
+
+- Demo video (3 min, view access for everyone): https://drive.google.com/drive/folders/1Kc8XjAuv05QWoAxcZjPPfCsyYR0I3glq?usp=sharing
+- Weekly pulse: weekly_pulse.md
+- Fee explainer: fee_explainer.md
+
 # Weekly Product Pulse + Fee Explainer: HDFC Mutual Fund app
 
 An AI workflow that turns recent public app reviews into (1) a short weekly product pulse for the internal team and (2) a neutral, facts-only explainer for one recurring fee/charge confusion. After a human approves it, the result is written to a Google Doc log and saved as a Gmail **draft** (never sent) through a Make.com scenario.
